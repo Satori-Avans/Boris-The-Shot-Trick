@@ -32,7 +32,7 @@
 
 ## 💖 Поддержать автора
 Если вам понравился мод и вы хотите поддержать выход финальной версии и новых обновлений:  
-👉 [**Поддержать на DonationAlerts**](https://donationalerts.com)
+👉 [**Поддержать на DonationAlerts**](https://www.donationalerts.com/r/satori_avans)
 
 ---
 
